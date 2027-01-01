@@ -3,7 +3,7 @@
 
 package:
   name: r-clintrialx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5129df3c1a4cd1bce209944f7bccdcfaae071eeb83358649158168beb8f081ab
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
